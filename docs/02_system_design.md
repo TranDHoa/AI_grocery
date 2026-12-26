@@ -2,10 +2,6 @@
 
 ## 1. Technology Responsibilities
 
-# 02. System Design — Tạp Hóa AI
-
-## 1. Technology Responsibilities
-
 | STT | Nhiệm vụ | Công nghệ sử dụng | Lý do lựa chọn |
 |---|---|---|---|
 | 1 | Nhận diện sản phẩm qua ảnh | Image Embedding + Similarity Search (DINOv2 hoặc CLIP + Cosine Similarity) | Cửa hàng không có mã vạch, ít ảnh mẫu và nhập món mới liên tục; chỉ cần chụp 3–5 ảnh mẫu để tạo vector, không phải gán nhãn hàng trăm ảnh hay huấn luyện lại mô hình như YOLO/Classification. |
